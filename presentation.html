@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>OreVault - Presentazione Ufficiale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Reveal.js CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+  
+  <!-- Tema Black (elegante e a tema col sito) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css" id="theme">
+
+  <style>
+    .reveal h1, .reveal h2, .reveal h3 {
+      font-family: 'Inter', sans-serif;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: #0ea5e9;
+      text-shadow: 0 4px 20px rgba(14, 165, 233, 0.4);
+    }
+    .reveal p, .reveal li {
+      font-family: 'Inter', sans-serif;
+      color: #e5e5e5;
+    }
+    .accent {
+      color: #4ade80 !important;
+    }
+    .glass-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      
+      <!-- Slide 1: Intro -->
+      <section>
+        <h1>OREVAULT</h1>
+        <h3>L'Archivio Definitivo di Minecraft</h3>
+        <p style="margin-top: 50px;"><em>Premi la freccia <strong>Destra</strong> per iniziare</em></p>
+      </section>
+
+      <!-- Slide 2: L'Idea -->
+      <section>
+        <h2>L'Idea & La Visione</h2>
+        <div class="glass-box">
+          <ul>
+            <li class="fragment">Trasformare un semplice "sito wiki" in un'esperienza interattiva.</li>
+            <li class="fragment">Superare le classiche tabelle noiose.</li>
+            <li class="fragment">Fornire un'esperienza utente <span class="accent">Immersiva</span> e <span class="accent">Moderna</span>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Slide 3: Tecnologie -->
+      <section>
+        <h2>Lo Stack Tecnologico</h2>
+        <p>Come è stato costruito questo "Godlike UI":</p>
+        <br>
+        <ul>
+          <li class="fragment"><strong>React + Vite:</strong> Per fondamenta solide, componenti riutilizzabili e caricamenti istantanei.</li>
+          <li class="fragment"><strong>Framer Motion:</strong> Il motore fisico dietro allo scorrimento, i pop-up fluidi e l'effetto parallasse.</li>
+          <li class="fragment"><strong>Vanilla CSS:</strong> Nessun framework CSS rigido. Solo stile puro, Glassmorphism e filtri avanzati.</li>
+        </ul>
+      </section>
+
+      <!-- Slide 4: Design -->
+      <section>
+        <h2>Il Design System</h2>
+        <div class="glass-box">
+          <p>Tre Pilastri Fondamentali:</p>
+          <ol>
+            <li class="fragment"><strong>Tema Dark Cinematico:</strong> Sfondo scuro per far brillare (letteralmente) i minerali.</li>
+            <li class="fragment"><strong>Tipografia "Scroll-Linked":</strong> Testi che si rivelano reagendo allo scroll del mouse.</li>
+            <li class="fragment"><strong>Interazione Fisica:</strong> Cursore personalizzato e pulsanti "vivi".</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Slide 5: Feature 1 -->
+      <section>
+        <h2>Feature Chiave: <br><span class="accent">Scroll Orizzontale</span></h2>
+        <p>Invece di scendere all'infinito verso il basso, l'Archivio si trasforma in una <strong class="accent">Galleria d'Arte orizzontale</strong>.</p>
+        <p class="fragment">L'utente scrolla con la rotellina, ma il contenuto scorre lateralmente. Una tecnica molto usata nei siti web "Awwwards".</p>
+      </section>
+
+      <!-- Slide 6: Feature 2 -->
+      <section>
+        <h2>Feature Chiave: <br><span class="accent">Layout Magico</span></h2>
+        <p>Cliccando su una carta orizzontale...</p>
+        <div class="glass-box fragment">
+          <p>L'immagine e il testo <em>non caricano una nuova pagina</em>, ma <strong>si espandono fisicamente</strong> nello schermo, prendendo tutto lo spazio disponibile per svelare i segreti del minerale.</p>
+        </div>
+      </section>
+
+      <!-- Slide 7: Mobile -->
+      <section>
+        <h2>Mobile First</h2>
+        <p>Su PC hai lo scorrimento orizzontale estremo.</p>
+        <p class="fragment">Su <span class="accent">Smartphone</span>, tutto collassa in eleganti schede verticali per una perfetta esperienza con un solo dito.</p>
+        <p class="fragment"><em>Prestazioni al 100% su ogni dispositivo.</em></p>
+      </section>
+
+      <!-- Slide 8: Fine -->
+      <section>
+        <h1 class="accent">Grazie!</h1>
+        <p>Ora, passiamo alla demo del sito.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Reveal.js Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      transition: 'convex', // Puoi cambiare con 'fade', 'slide', 'zoom'
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      center: true,
+    });
+  </script>
+</body>
+</html>
